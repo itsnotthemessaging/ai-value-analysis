@@ -1,0 +1,4 @@
+# One company per line. Lines starting with # are ignored.
+# python scripts/compare.py --file vendors.example.txt
+example.com
+example.org
